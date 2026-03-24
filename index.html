@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <input type="text" id="searchQuery" placeholder="Search for videos...">
+<button id="searchBtn">Search</button>
+
+<div id="resultsGrid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+  <!-- Thumbnails will be injected here -->
+</div>
+
+<!-- Video Player Modal (hidden by default) -->
+<div id="videoModal" style="display:none;">
+  <div id="player"></div>
+  <button onclick="closePlayer()">Close</button>
+</div>
+<input type="text" id="searchQuery" placeholder="Search for videos...">
+<select id="categoryFilter">
+  <option value="">All Categories</option>
+  <option value="10">Music</option>
+  <option value="20">Gaming</option>
+  <option value="17">Sports</option>
+  <option value="28">Tech</option>
+</select>
+<button id="searchBtn">Search</button>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
